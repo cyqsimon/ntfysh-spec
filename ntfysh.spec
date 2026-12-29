@@ -3,7 +3,7 @@
 %global _ntfy_user ntfy
 
 Name:           ntfysh
-Version:        2.39.0
+Version:        2.40.0
 Release:        1%{?dist}
 Summary:        Send push notifications to your phone or desktop via PUT/POST
 
@@ -147,6 +147,9 @@ mkdir -p %{buildroot}%{_sharedstatedir}/%{_prj_name}
 %systemd_user_postun_with_restart %{_prj_name}-client.service
 
 %changelog
+* Wed Dec 30 2026 cyqsimon - 2.40.0-1
+- Release 2.40.0
+
 * Thu Dec 24 2026 cyqsimon - 2.39.0-1
 - Release 2.39.0
 
